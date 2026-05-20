@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>🐬 Dolphin Explorer ML</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+</head>
+<body>
+    <div class="ocean-bg"></div>
+
+    <div class="game-wrapper">
+        <header>
+            <h1>🐬 Dolphin Classifier</h1>
+            <div class="stats">
+                <div class="stat-card">OBJETIVO: <span id="target-dolphin">Cargando...</span></div>
+                <div class="stat-card">PUNTOS: <span id="score">0</span></div>
+            </div>
+        </header>
+
+        <main class="lab-area">
+            <div class="upload-section">
+                <div id="preview-container">
+                    <img id="image-preview" src="https://via.placeholder.com/300x200?text=Sube+una+foto" alt="Vista previa">
+                </div>
+                
+                <label for="file-upload" class="custom-file-upload">
+                    📂 Subir Foto de Delfín
+                </label>
+                <input id="file-upload" type="file" accept="image/*" />
+            </div>
+
+            <div class="result-section">
+                <h2>Resultado del Escáner:</h2>
+                <div id="prediction-text">Esperando muestra...</div>
+                <div id="feedback-msg"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/classifier.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
